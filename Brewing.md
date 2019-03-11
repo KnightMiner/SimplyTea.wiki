@@ -1,6 +1,6 @@
 Making tea in Simply Tea requires three main ingredients: a teabag filled with tea leaves or herbs, a teacup, and a teapot of boiling water, and 
 
-### Tea Bags
+## Tea Bags
 
 Tea bags can be crafted using paper and string in the following recipe:
 
@@ -12,14 +12,14 @@ Once crafted, the tea bag can be filled with two of the proper leaves or herbs i
 
 Tea bags can be filled with four different types of tea, and each filled bag can only be used once:
 
-* <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teabag_green.png">**Green Tea Bag**: Filled with <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/tea_leaf.png">tea leaves to make green tea.
+* <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teabag_green.png">**Green Tea Bag**: Filled with <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/leaf_tea.png">tea leaves to make green tea.
 * <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teabag_black.png">**Black Tea Bag**: Filled with <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/fermented_tea.png">black tea to make black tea or chai. Black tea is obtained by smelting tea leaves (or drying tea leaves on a Tinkers Construct drying rack).
 * <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teabag_green.png">**Dandelion Tea Bag**: Filled with <img src="/elucent/SimplyTea/wiki/images/items/dandelion.png">dandelions to make dandelion tea.
 * <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teabag_chamomile.png">**Chamomile Tea**: Filled with <img src="/elucent/SimplyTea/wiki/images/items/chamomile.png">chamomile to make chamomile tea. Chamomile tea is only available if [Rustic](https://minecraft.curseforge.com/projects/rustic) is installed.
 
 See [[drinks]] for more information on each type of tea.
 
-### Tea Cups
+## Tea Cups
 
 Tea cups are crafted using clay and bone meal in the following configuration:
 
@@ -27,7 +27,7 @@ Tea cups are crafted using clay and bone meal in the following configuration:
 
 Tea cups stack up to 16 and are reusable.
 
-### Teapots
+## Teapots
 
 Teapots are crafted using clay and cyan dye in the following recipe:
 
@@ -35,7 +35,7 @@ Teapots are crafted using clay and cyan dye in the following recipe:
 
 
 
-#### Boiling Water
+### Boiling Water
 
 Teapots can be filled with water by right clicking a source block or a cauldron. Additionally, depending on available mods the teapot can also be filled by right clicking a tank containing water. Once filled, a teapot needs to be boiled in a furnace:
 
@@ -49,7 +49,7 @@ Tea can be made using any of the four types of teabags. A teapot can be used up 
 
 See [[drinks]] for more information on each tea type.
 
-#### Frothed Milk
+### Frothed Milk
 
 Instead of filling with water, a teapot can be filled with milk either by right clicking a cow or (depending on available mods) a tank containing milk. Milk can be frothed by placing it in a furnace:
 
