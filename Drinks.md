@@ -1,4 +1,4 @@
-Simply Tea provides three different types of drinks: caffeinated tea, herbal tea, and hot cocoa. All teas restore a bit of hunger and saturation when drunk, and can be drunk twice before emptying. See [[making tea|Making Tea]] for more information on brewing teas.
+Simply Tea provides three different types of drinks: caffeinated tea, herbal tea, and hot cocoa. All teas restore a bit of hunger and saturation when drunk, and can be drunk twice before emptying. See [[brewing]] for more information on brewing teas.
 
 ## Caffeinated Tea
 
