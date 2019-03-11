@@ -23,7 +23,7 @@ See [[drinks]] for more information on each type of tea.
 
 Tea cups are crafted using clay and bone meal in the following configuration:
 
-<img src="/elucent/SimplyTea/wiki/images/recipes/tea-cup.png" alt="Tea cup recipe">
+<img src="/elucent/SimplyTea/wiki/images/recipes/cup.png" alt="Tea cup recipe">
 
 Tea cups stack up to 16 and are reusable.
 
