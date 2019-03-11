@@ -1,4 +1,4 @@
-<img src="/elucent/SimplyTea/wiki/images/forest-tree.jpg" width="50%" alt="A tea tree in the forest">
+<img src="/elucent/SimplyTea/wiki/images/forest-tree.jpg" alt="A tea tree in the forest">
 
 Tea trees naturally spawn in forest biomes, providing the following resources:
 
