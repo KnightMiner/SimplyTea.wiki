@@ -15,8 +15,11 @@ Herbal tea provides the player with the restful status effect when drunk. If the
 * <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/cup_tea_floral.png">**Dandelion Tea**: Brewed with <img src="/elucent/SimplyTea/wiki/images/items/dandelion.png">dandelions. Dandelion tea restores less health.
 * <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/cup_tea_chamomile.png">**Chamomile Tea**: Brewed with <img src="/elucent/SimplyTea/wiki/images/items/chamomile.png">chamomile. Chamomile tea restores more health than dandelion tea, but is only available if [Rustic](https://minecraft.curseforge.com/projects/rustic) is installed.
 
+
+## Chorus Tea
+
+<img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/cup_tea_chorus.png">**Chorus Tea** is much more mystical than the other teas. It can be made using<img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/chorus_petal.png">chorus petals, which are dropped from chorus flowers if the chorus plant below is broken. Drinking chorus tea grants the player the enderfalling status effect, which reduces fall damage and prevents damage from ender pearls.
+
 ## Hot Chocolate
 
-In addition to tea, Simply Tea provides hot chocolate:
-
-* <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/cup_cocoa.png">**Hot Chocolate**: Brewed with <img src="/elucent/SimplyTea/wiki/images/items/cocoa_beans.png">cocoa beans and <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teapot_frothed.png">frothed milk. Hot chocolate clears status effects when drunk, and unlike other drinks does not require a tea bag to brew.
+<img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/cup_cocoa.png">**Hot Chocolate** is brewed with <img src="/elucent/SimplyTea/wiki/images/items/cocoa_beans.png">cocoa beans and <img src="https://raw.githubusercontent.com/elucent/SimplyTea/master/src/main/resources/assets/simplytea/textures/items/teapot_frothed.png">frothed milk. Hot chocolate clears status effects when drunk, and unlike other drinks does not require a tea bag to brew.
