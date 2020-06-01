@@ -18,7 +18,7 @@ Herbal tea provides the player with the restful status effect when drunk. If the
 
 ## Chorus Tea
 
-<img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/cup_tea_chorus.png">**Chorus Tea** is much more mystical than the other teas. It can be made using<img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/teapot_boiling.png">boiling water and <img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/chorus_petal.png">chorus petals, which are dropped from chorus flowers if the chorus plant below is broken. Drinking chorus tea grants the player the enderfalling status effect, which reduces fall damage and prevents damage from ender pearls.
+<img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/cup_tea_chorus.png">**Chorus Tea** is much more mystical than the other teas. It can be made using <img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/teapot_boiling.png">boiling water and <img src="https://raw.githubusercontent.com/elucent/SimplyTea/1.15/src/main/resources/assets/simplytea/textures/item/chorus_petal.png">chorus petals, which are dropped from chorus flowers if the chorus plant below is broken. Drinking chorus tea grants the player the enderfalling status effect, which reduces fall damage and prevents damage from ender pearls.
 
 ## Hot Chocolate
 
