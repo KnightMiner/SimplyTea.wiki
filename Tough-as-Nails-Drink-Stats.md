@@ -1,5 +1,7 @@
 Below is a config that adds drink stats for Tough as Nails, until I get around to adding proper API support:
 
+### 1.12
+
 ```
 [
   {
@@ -111,4 +113,38 @@ Below is a config that adds drink stats for Tough as Nails, until I get around t
     "poisonChance": 0.0
   }
 ]
+```
+
+### 1.16
+
+```
+	[[drink_options.drink_entries]]
+		poison_chance = 0
+		thirst = 3
+		hydration = 0.6
+		location = "simplytea:cup_tea_black"
+    
+	[[drink_options.drink_entries]]
+		poison_chance = 0
+		thirst = 4
+		hydration = 0.8
+		location = "simplytea:cup_tea_green"
+    
+	[[drink_options.drink_entries]]
+		poison_chance = 0
+		thirst = 3
+		hydration = 0.5
+		location = "simplytea:cup_tea_floral"
+    
+	[[drink_options.drink_entries]]
+		poison_chance = 0
+		thirst = 2
+		hydration = 0.6
+		location = "simplytea:cup_tea_chai"
+    
+	[[drink_options.drink_entries]]
+		poison_chance = 0
+		thirst = 4
+		hydration = 0.5
+		location = "simplytea:cup_cocoa"
 ```
